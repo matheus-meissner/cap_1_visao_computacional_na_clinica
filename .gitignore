@@ -1,3 +1,6 @@
 .venv/
 data/
 .ipynb_checkpoints/
+
+# Enunciado da atividade (material da FIAP, contém dados pessoais)
+cap_1_visao_computacional_na_clinica.pdf
