@@ -2,7 +2,8 @@
 
 Entrega da atividade **Cap 1 – Visão Computacional na Clínica** (FIAP, Fase 4). O protótipo classifica **imagens de ECG de 12 derivações** em quatro classes com duas abordagens de CNN e apresenta o resultado num notebook interativo.
 
-**Integrante:** Matheus Iembo Meissner (Grupo 30)
+**Integrante:** Matheus Iembo Meissner (Grupo 30)  
+**Repositório:** https://github.com/matheus-meissner/cap_1_visao_computacional_na_clinica
 
 ## Estrutura do repositório
 

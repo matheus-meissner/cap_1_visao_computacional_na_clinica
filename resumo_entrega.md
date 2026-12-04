@@ -7,13 +7,13 @@ lang: pt-BR
 ## Identificação
 
 | | |
-|-----------------------------|---------------------------------------------------------------|
+|-------------------|------------------------------------------------------------------------------|
 | **Aluno** | Matheus Meissner |
 | **RA** | 567080 |
 | **Grupo** | Grupo 30 |
 | **Atividade** | Fase 4 – Cap 1: Visão Computacional na Clínica |
 | **Data de entrega** | 04/12/2026 |
-| **Repositório GitHub** | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| **GitHub** | [github.com/matheus-meissner/cap_1_visao_computacional_na_clinica](https://github.com/matheus-meissner/cap_1_visao_computacional_na_clinica) |
 
 ## Sobre o trabalho
 
